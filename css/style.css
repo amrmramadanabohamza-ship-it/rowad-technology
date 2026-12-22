@@ -104,6 +104,7 @@ img { display: block; max-width: 100%; }
 .section-heading h2 span, .faq-heading h2 span, .registration-copy h2 span, .instructor-intro h2 span { color: var(--blue); }
 .section-heading > p:last-child { margin: 10px 0 0; color: var(--muted); font-size: .95rem; }
 .card-grid { display: grid; gap: 14px; }
+.grid-2 { display: grid; gap: 14px; }
 .info-card { position: relative; min-height: 180px; padding: 22px 20px; background: var(--white); border: 1px solid var(--border); border-radius: 11px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 .info-card:hover { border-color: #bedbe9; box-shadow: 0 13px 30px rgba(7,27,54,.07); transform: translateY(-4px); }
 .card-index { position: absolute; inset-block-start: 17px; inset-inline-end: 18px; color: #a5b4c2; font: 700 .7rem ui-monospace, monospace; }
@@ -238,6 +239,7 @@ img { display: block; max-width: 100%; }
   .journey-tags { justify-content: flex-start; }
   .journey-step:nth-child(odd) .journey-tags { justify-content: flex-start; }
   .journey-side-note { display: block; grid-column: 3; grid-row: 1; align-self: start; margin-top: 10px; color: #aebdca; font: 700 .61rem ui-monospace, monospace; letter-spacing: .13em; direction: ltr; text-align: right; }
+  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .journey-step:nth-child(odd) .journey-side-note { grid-column: 1; text-align: left; }
   .instructor-layout { grid-template-columns: 1fr .95fr; gap: 60px; }
   .instructor-card { padding: 30px; }
